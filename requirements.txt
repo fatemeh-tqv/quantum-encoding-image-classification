@@ -1,0 +1,14 @@
+# Core numerical and plotting libraries
+numpy>=1.26
+matplotlib>=3.8
+
+# Machine learning and image preprocessing
+scikit-learn>=1.4
+scikit-image>=0.22
+tensorflow>=2.15
+
+# Quantum machine learning
+PennyLane==0.45.1
+
+# Notebook environment
+jupyter>=1.0
