@@ -142,10 +142,8 @@ The included `.npz` files contain the saved parameter arrays from the reported r
 - Results are specific to the datasets, preprocessing, model architecture, and training settings used here.
 - A higher score in these experiments alone is not evidence of quantum advantage.
 
-## Citation
 
-If you use this project, please cite or link to this repository and the accompanying `report.pdf`.
 
 ## Author
 
-Add your name and GitHub profile here.
+GitHub: [@fatemeh-tqv](https://github.com/fatemeh-tqv)
